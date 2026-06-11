@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>Tailwind Website</title>
+  <link rel="stylesheet" href="output.css" />
+</head>
+
+<body class="overflow-x-hidden">
+  <section>
+    <!--? NavBar Section -->
+    <nav class="mx-4 my-4">
+      <div class="flex justify-between items-center">
+        <!-- ? LEFT SIDE PART -->
+        <div class="flex gap-1 items-center cursor-pointer">
+          <img class="w-12 h-12" src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%200.png"
+            alt="" />
+          <span class="font-medium text-2xl">ToDesktop</span>
+        </div>
+        <!-- ? MEDDILE SIDE PART -->
+        <div class="hidden lg:flex gap-10 font-medium text-lg">
+          <a class="hover:text-blue-700" href="#">Pricing</a>
+          <a class="hover:text-blue-700" href="#">Docs</a>
+          <a class="hover:text-blue-700" href="#">Changelog</a>
+          <a class="hover:text-blue-700" href="#">Blogs</a>
+          <a class="hover:text-blue-700" href="#">Login</a>
+        </div>
+        <!-- ? RIGHT SIDE PART -->
+        <div class="hidden lg:flex gap-2 justify-center items-center border px-4 py-2 rounded-md hover:border-2">
+          <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%201.svg" alt="" />
+          <a class="font-medium text-lg" href="">
+            Electron Developer <i class="fa-solid fa-arrow-right-long"></i></a>
+        </div>
+        <!-- ? PHONE BUTTON -->
+        <button class="lg:hidden">
+          <i id="openMenu" class="fa-solid fa-bars text-2xl text-gray-500 cursor-pointer"></i>
+        </button>
+      </div>
+
+      <!-- ? FOR PHONE RESPONSIVE -->
+      <div id="mobileMenu" class="hidden fixed bg-white inset-0">
+        <nav class="flex justify-between mx-2 my-3">
+          <div class="flex gap-1 items-center cursor-pointer">
+            <img class="w-12 h-12" src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%200.png"
+              alt="" />
+            <span class="font-medium text-2xl">ToDesktop</span>
+          </div>
+          <button class="lg:hidden">
+            <i id="closeMenu" class="fa-solid fa-xmark text-2xl text-gray-500 cursor-pointer"></i>
+          </button>
+        </nav>
+        <div class="flex flex-col text-6xl font-extralight">
+          <a class="hover:text-blue-700" href="#">Pricing</a>
+          <a class="hover:text-blue-700" href="#">Docs</a>
+          <a class="hover:text-blue-700" href="#">Changelog</a>
+          <a class="hover:text-blue-700" href="#">Blogs</a>
+          <a class="hover:text-blue-700" href="#">Login</a>
+        </div>
+        <div class="flex gap-5 justify-center items-center my-20 font-extrabold mx-9">
+          <img class="w-10 h-15" src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%201.svg"
+            alt="" />
+          <a class="font-medium text-4xl" href="">
+            Electron Developer <i class="fa-solid fa-arrow-right-long"></i></a>
+        </div>
+      </div>
+    </nav>
+
+    <!--? MAIN HERO SECTION -->
+    <section id="hero_section" class="min-h-screen bg-linear-to-b from-purple-100 via-orange-100 to-transparent">
+      <!-- ? For Mobile Phone -->
+      <div class="px-10 py-10 flex justify-center flex-col gap-5 sm:items-center sm:text-center">
+        <!-- ? Main Box -->
+        <div
+          class="flex justify-center gap-3 items-center border border-amber-500 rounded-md w-fit px-6 py-2 bg-amber-100 shadow-lg hover:-translate-1 transition group mt-20 cursor-pointer">
+          <div class="h-2 w-2 border-amber-600 bg-amber-500 rounded-full"></div>
+          <p class="font-medium text-amber-950">
+            v0.21.1:
+            <span class="text-amber-800 text-lg">Find-in-page bug fixes</span>
+          </p>
+          <i class="fa-solid fa-arrow-right-long text-amber-700 group-hover:translate-x-2 transition duration-500"></i>
+        </div>
+
+        <!-- ? It See when website in Laptop -->
+        <div class="hidden sm:flex justify-center gap-8 mt-10">
+          <p class="text-2xl text-gray-600">
+            <i class="fa-solid fa-file-code"></i> Code Optional
+          </p>
+          <p class="text-2xl text-gray-600">
+            <i class="fa-solid fa-hand-back-fist"></i> Drag & Drop Builder
+          </p>
+          <p class="text-2xl text-gray-600">
+            <i class="fa-solid fa-laptop"></i> Windows , Mac , Linux
+          </p>
+        </div>
+
+        <!-- ? Main Text  -->
+        <div class="py-10">
+          <h1 class="text-black text-6xl font-bold sm:text-7xl">
+            Web app to desktop app in minutes
+          </h1>
+          <p class="text-2xl py-10 sm:text-4xl">
+            Take your web app codebase and transform it into a <br />
+            cross platform desktop app with native functionality.
+          </p>
+        </div>
+        <!-- ? Main Button's -->
+        <div class="flex flex-col gap-10 justify-center items-center sm:flex-row">
+          <button class="border-none bg-blue-700 text-white px-10 py-3 text-4xl rounded-md sm:text-2xl sm:px-6 sm:py-2">
+            Dowland Now
+          </button>
+          <button
+            class="border border-black bg-white text-black px-17 py-3 text-4xl rounded-md sm:text-2xl sm:px-6 sm:py-2">
+            Read Docs
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ? COMPANY SECTION -->
+    <section id="company_section" class="">
+      <!-- ?Top Heading -->
+      <div class="flex justify-center items-center">
+        <i class="fa-solid fa-arrow-turn-down text-6xl mt-15 rotate-y-180 text-gray-500"></i>
+        <h1 class="text-2xl font-bold">APPS POWERED BY TODESKTOP</h1>
+        <i class="fa-solid fa-arrow-turn-down text-6xl mt-15 text-gray-500"></i>
+      </div>
+      <!-- ! COLUMN SECTION START -->
+      <div id="columSection" class="flex gap-8 flex-col mt-10">
+        <!-- ? COLOUM 1 -->
+        <div id="Coloum-1" class="flex gap-8 w-screen -translate-x-50">
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%205.png" alt="" />
+            <span class="text-2xl font-medium">Convy</span>
+          </div>
+
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%206.png" alt="" />
+            <span class="text-2xl font-medium">Morgen</span>
+          </div>
+
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%207.png" alt="" />
+            <span class="text-2xl font-medium">Campsite</span>
+          </div>
+
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%204.png" alt="" />
+            <span class="text-2xl font-medium">LifeAt</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%205.png" alt="" />
+            <span class="text-2xl font-medium">Convy</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%206.png" alt="" />
+            <span class="text-2xl font-medium">Morgen</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%207.png" alt="" />
+            <span class="text-2xl font-medium">Campsite</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%208.png" alt="" />
+            <span class="text-2xl font-medium">Rise</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%209.png" alt="" />
+            <span class="text-2xl font-medium">ClickUp</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2010.png" alt="" />
+            <span class="text-2xl font-medium">Notion</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2011.png" alt="" />
+            <span class="text-2xl font-medium">Sunsama</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2012.png" alt="" />
+            <span class="text-2xl font-medium">Beeper</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2012.png" alt="" />
+            <span class="text-2xl font-medium">Beeper</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2012.png" alt="" />
+            <span class="text-2xl font-medium">Beeper</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2012.png" alt="" />
+            <span class="text-2xl font-medium">Beeper</span>
+          </div>
+        </div>
+        <!-- ? COLUMN 2 -->
+        <div id="Coloum-2" class="flex gap-8 w-screen -translate-x-36">
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%204.png" alt="" />
+            <span class="text-2xl font-medium">LifeAt</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%205.png" alt="" />
+            <span class="text-2xl font-medium">Convy</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%206.png" alt="" />
+            <span class="text-2xl font-medium">Morgen</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%207.png" alt="" />
+            <span class="text-2xl font-medium">Campsite</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%208.png" alt="" />
+            <span class="text-2xl font-medium">Rise</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%209.png" alt="" />
+            <span class="text-2xl font-medium">ClickUp</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2010.png" alt="" />
+            <span class="text-2xl font-medium">Notion</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2011.png" alt="" />
+            <span class="text-2xl font-medium">Sunsama</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2012.png" alt="" />
+            <span class="text-2xl font-medium">Beeper</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2010.png" alt="" />
+            <span class="text-2xl font-medium">Notion</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%207.png" alt="" />
+            <span class="text-2xl font-medium">Campsite</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2012.png" alt="" />
+            <span class="text-2xl font-medium">Beeper</span>
+          </div>
+        </div>
+        <!-- ? COLUMN 3 -->
+        <div id="Coloum-3" class="sm:hidden flex gap-8 w-screen -translate-x-50">
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%204.png" alt="" />
+            <span class="text-2xl font-medium">LifeAt</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%205.png" alt="" />
+            <span class="text-2xl font-medium">Convy</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%206.png" alt="" />
+            <span class="text-2xl font-medium">Morgen</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%207.png" alt="" />
+            <span class="text-2xl font-medium">Campsite</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%208.png" alt="" />
+            <span class="text-2xl font-medium">Rise</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%209.png" alt="" />
+            <span class="text-2xl font-medium">ClickUp</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2010.png" alt="" />
+            <span class="text-2xl font-medium">Notion</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2011.png" alt="" />
+            <span class="text-2xl font-medium">Sunsama</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2012.png" alt="" />
+            <span class="text-2xl font-medium">Beeper</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2012.png" alt="" />
+            <span class="text-2xl font-medium">Beeper</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2012.png" alt="" />
+            <span class="text-2xl font-medium">Beeper</span>
+          </div>
+          <div class="border w-fit px-6 py-2 rounded-2xl flex flex-col justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2012.png" alt="" />
+            <span class="text-2xl font-medium">Beeper</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ? Information Section -->
+    <section class="min-h-screen mt-40">
+      <div class="flex flex-col gap-20 px-10">
+        <!-- ? HEADING -->
+        <h1 class="text-6xl font-bold ">How it works</h1>
+        <!-- ? BOX NUMBER 1 -->
+        <div id="box1" class="border rounded-3xl flex flex-col gap-10 px-5 py-10 lg:flex lg:flex-row lg:gap-40">
+          <div id="box1Information" class="flex flex-col gap-5 justify-start items-start  md:w-180 md:gap-10">
+            <button
+              class="text-2xl text-amber-900 border border-orange-400 bg-amber-100 px-4 py-2 rounded-md font-medium">Step
+              1</button>
+            <h1 class="text-5xl font-medium"">Bootstrap straight from your web app</h1>
+              <p class=" text-3xl font-light">Copy and paste your web app url into ToDesktop. Customise your app
+              design, app icon and window frame UI with no code</p>
+              <div class="flex gap-40">
+                <div class="text-2xl font-normal">
+                  <ul>
+                    <li><i class="fa-solid fa-check"></i> Multiple windows</li>
+                    <li><i class="fa-solid fa-check"></i> Multiple windows</li>
+                    <li><i class="fa-solid fa-check"></i> Multiple windows</li>
+                  </ul>
+                </div>
+                <div class="text-2xl font-normal">
+                  <ul>
+                    <li><i class="fa-solid fa-check"></i> Multiple windows</li>
+                    <li><i class="fa-solid fa-check"></i> Multiple windows</li>
+                    <li><i class="fa-solid fa-check"></i> Multiple windows</li>
+                  </ul>
+                </div>
+              </div>
+          </div>
+          <div id="box1Imgae" class="flex justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2066.svg" alt="">
+          </div>
+        </div>
+        <!-- ? BOX NUMBER 2 -->
+        <div id="box1" class="border rounded-3xl flex flex-col gap-10 px-5 py-10 lg:flex lg:flex-row lg:gap-40">
+          <div id="box1Information" class="flex flex-col gap-5 justify-start items-start  md:w-180 md:gap-10">
+            <button
+              class="text-2xl text-amber-900 border border-orange-400 bg-amber-100 px-4 py-2 rounded-md font-medium">Step
+              2</button>
+            <h1 class="text-5xl font-medium"">Bootstrap straight from your web app</h1>
+              <p class=" text-3xl font-light">Copy and paste your web app url into ToDesktop. Customise your app
+              design, app icon and window frame UI with no code</p>
+              <div class="flex gap-40">
+                <div class="text-2xl font-normal">
+                  <ul>
+                    <li><i class="fa-solid fa-check"></i> Multiple windows</li>
+                    <li><i class="fa-solid fa-check"></i> Multiple windows</li>
+                    <li><i class="fa-solid fa-check"></i> Multiple windows</li>
+                  </ul>
+                </div>
+                <div class="text-2xl font-normal">
+                  <ul>
+                    <li><i class="fa-solid fa-check"></i> Multiple windows</li>
+                    <li><i class="fa-solid fa-check"></i> Multiple windows</li>
+                    <li><i class="fa-solid fa-check"></i> Multiple windows</li>
+                  </ul>
+                </div>
+              </div>
+          </div>
+          <div id="box1Imgae" class="flex justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2066.svg" alt="">
+          </div>
+        </div>
+        <!-- ? BOX NUMBER 3 -->
+        <div id="box1" class="border rounded-3xl flex flex-col gap-10 px-5 py-10 lg:flex lg:flex-row lg:gap-40">
+          <div id="box1Information" class="flex flex-col gap-5 justify-start items-start  md:w-180 md:gap-10">
+            <button
+              class="text-2xl text-amber-900 border border-orange-400 bg-amber-100 px-4 py-2 rounded-md font-medium">Step
+              3</button>
+            <h1 class="text-5xl font-medium"">Bootstrap straight from your web app</h1>
+              <p class=" text-3xl font-light">Copy and paste your web app url into ToDesktop. Customise your app
+              design, app icon and window frame UI with no code</p>
+              <div class="flex gap-40">
+                <div class="text-2xl font-normal">
+                  <ul>
+                    <li><i class="fa-solid fa-check"></i> Multiple windows</li>
+                    <li><i class="fa-solid fa-check"></i> Multiple windows</li>
+                    <li><i class="fa-solid fa-check"></i> Multiple windows</li>
+                  </ul>
+                </div>
+                <div class="text-2xl font-normal">
+                  <ul>
+                    <li><i class="fa-solid fa-check"></i> Multiple windows</li>
+                    <li><i class="fa-solid fa-check"></i> Multiple windows</li>
+                    <li><i class="fa-solid fa-check"></i> Multiple windows</li>
+                  </ul>
+                </div>
+              </div>
+          </div>
+          <div id="box1Imgae" class="flex justify-center items-center">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2066.svg" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ? DETAILS SECTION -->
+    <section class="min-h-screen mt-40 px-10 ">
+      <!-- ? DETAILS HEADING  -->
+      <h1 class="text-8xl font-bold ">ToDesktop handles the <br> details</h1>
+      <!-- ? COLUMN SECTION -->
+      <div class="flex flex-col gap-10 lg:flex-row lg:gap-10  mt-20 ">
+
+        <!-- ? COLUMN 1 -->
+        <div class="flex gap-5 flex-col">
+          <!-- ? COLUMN 1 BOX 1 -->
+          <div
+            class="border-2 border-blue-300  bg-blue-100 px-12  py-6 rounded-2xl flex gap-10 flex-col justify-center items-center hover:bg-linear-to-br from-purple-300 via-purple-500 to-amber-100">
+            <h1 class="text-4xl">Native Notifications</h1>
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2037.png" alt="">
+          </div>
+          <!-- ? COLUMN 1 BOX 2 -->
+          <div
+            class="border-2 border-blue-300  bg-blue-100 px-12  py-6 rounded-2xl flex gap-10 flex-col justify-center items-center hover:bg-linear-to-br from-purple-300 via-purple-500 to-amber-100">
+            <h1 class="text-4xl">Native Notifications</h1>
+            <p class="text-2xl">We’ll ensure the underlying browser is <br> up to date and deliver performance <br>
+              improvements, security patches, & <br> additional features.</p>
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2040.png" alt="">
+          </div>
+        </div>
+        <!-- ? COLUMN 2 -->
+        <div class="flex gap-5 flex-col">
+          <!-- ? COLUMN 2 BOX 1 -->
+          <div
+            class="border-2 border-blue-300  bg-blue-100 px-12  py-6 rounded-2xl flex gap-10 flex-col justify-center items-center hover:bg-linear-to-br from-purple-300 via-purple-500 to-amber-100">
+            <h1 class="text-4xl">Native Notifications</h1>
+            <p class="text-2xl">We’ll ensure the underlying browser is <br> up to date and deliver performance <br>
+              improvements, security patches, & <br> additional features.</p>
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2038.png" alt="">
+          </div>
+          <!-- ? COLUMN 2 BOX 2 -->
+          <div
+            class="border-2 border-blue-300  bg-blue-100 px-12  py-6 rounded-2xl flex gap-10 flex-col justify-center items-center hover:bg-linear-to-br from-purple-300 via-purple-500 to-amber-100">
+            <h1 class="text-4xl">Native Notifications</h1>
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2037.png" alt="">
+          </div>
+        </div>
+        <!-- ? COLUMN 3 -->
+        <div class="flex gap-5 flex-col">
+          <!-- ? COLUMN 3 BOX 1 -->
+          <div
+            class="border-2 border-blue-300  bg-blue-100 px-12  py-6 rounded-2xl flex gap-10 flex-col justify-center items-center hover:bg-linear-to-br from-purple-300 via-purple-500 to-amber-100">
+            <h1 class="text-4xl">Native Notifications</h1>
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2039.png" alt="">
+          </div>
+          <!-- ? COLUMN 3 BOX 2 -->
+          <div
+            class="border-2 border-blue-300  bg-blue-100 px-12  py-6 rounded-2xl flex gap-10 flex-col justify-center items-center hover:bg-linear-to-br from-purple-300 via-purple-500 to-amber-100">
+            <h1 class="text-4xl">Native Notifications</h1>
+            <p class="text-2xl">We’ll ensure the underlying browser is <br> up to date and deliver performance <br>
+              improvements, security patches, & <br> additional features.</p>
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2038.png" alt="">
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ? Information Section-->
+    <section class="min-h-screen mt-40  ">
+      <div class="mx-10 ">
+        <h1 class="text-7xl font-medium">Customer stories</h1>
+        <div class="mt-15  gap-20  border border-gray-700 rounded-3xl py-6 pl-12 flex lg:flex-row flex-col">
+          <div class="flex flex-col gap-10 ">
+            <img class="w-40 h-auto "
+              src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2044.svg" alt="">
+            <p class="text-2xl font-medium">ClickUp used ToDesktop to get their desktop app in front of customers in
+              days instead of months.</p>
+            <div class=" flex flex-col gap-5">
+              <div class=" flex gap-3">
+                <div
+                  class="border border-amber-300 text-amber-900 text-lg font-medium px-2 py-1 rounded-2xl w-fit bg-amber-100 flex gap-1 justify-center items-center">
+                  <i class="fa-solid fa-check"></i>
+                  <p class="text-center"> Chromeless UI</p>
+                </div>
+                <div
+                  class="border border-amber-300 text-amber-900 text-lg font-medium px-2 py-1 rounded-2xl w-fit bg-amber-100 flex gap-1 justify-center items-center">
+                  <i class="fa-solid fa-check"></i>
+                  <p class="text-center"> Native spellcheck</p>
+                </div>
+                <div
+                  class="border border-amber-300 text-amber-900 text-lg font-medium px-2 py-1 rounded-2xl w-fit bg-amber-100 flex gap-1 justify-center items-center">
+                  <i class="fa-solid fa-check"></i>
+                  <p class="text-center"> Task time in menubar</p>
+                </div>
+              </div>
+              <div class=" flex gap-3">
+                <div
+                  class="border border-amber-300 text-amber-900 text-lg font-medium px-2 py-1 rounded-2xl w-fit bg-amber-100 flex gap-1 justify-center items-center">
+                  <i class="fa-solid fa-check"></i>
+                  <p class="text-center"> Notification count in the dock</p>
+                </div>
+
+                <div
+                  class="border border-amber-300 text-amber-900 text-lg font-medium px-2 py-1 rounded-2xl w-fit bg-amber-100 flex gap-1 justify-center items-center">
+                  <i class="fa-solid fa-check"></i>
+                  <p class="text-center"> Global hotkey to create task</p>
+                </div>
+              </div>
+            </div>
+            <p class="text-2xl font-light text-gray-500">“ToDesktop provided us with a polished desktop app in no time.
+              Their expert team guided us through a smooth
+              migration from our outdated legacy desktop app, enabling us to deliver new and improved features to our
+              customers within days.”</p>
+            <div class="flex gap-5 items-center">
+              <img class="w-15 h-15 rounded-full"
+                src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2045.jpeg" alt="">
+              <div class="">
+                <p class="text-2xl font-medium">Himanshu Singh Bisht</p>
+                <p>Founder & CEO, ClickUp</p>
+              </div>
+            </div>
+          </div>
+          <div class="">
+            <img class="h-150 w-500"
+              src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%2046.png" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ? COURSE SECTION -->
+    <section class="min-h-screen mt-40 ">
+      <div class=" flex flex-col px-10">
+        <h1 class="text-7xl">Choose a plan that fits <br> your needs</h1>
+        <div class="flex lg:flex-row flex-col gap-10 mt-20">
+          <div class="border-none bg-blue-100 rounded-2xl px-6 py-3 flex flex-col gap-8">
+            <h1 class="text-5xl font-medium">Free</h1>
+            <p class="text-3xl">For personal use or testing your app before deploying to customers.</p>
+            <h3 class="text-2xl">Key Features</h3>
+            <div class="flex gap-5 flex-col  text-2xl">
+              <div class="flex gap-4 items-center ">
+                <i class="fa-solid fa-check"></i>
+                <p class="">Free for personal use</p>
+              </div>
+              <div class="flex gap-4 items-center">
+                <i class="fa-solid fa-check"></i>
+                <p>Free for personal use</p>
+              </div>
+              <div class="flex gap-4 items-center">
+                <i class="fa-solid fa-xmark"></i>
+                <p>Free for personal use</p>
+              </div>
+              <div class="flex gap-4 items-center">
+                <i class="fa-solid fa-xmark"></i>
+                <p>Free for personal use</p>
+              </div>
+            </div>
+            <button class="border py-4 text-4xl rounded-2xl bg-blue-600 text-white">Read Docs</button>
+          </div>
+          <div class="border-none bg-blue-100 rounded-2xl px-6 py-3 flex flex-col gap-8">
+            <h1 class="text-5xl font-medium">Free</h1>
+            <p class="text-3xl">For personal use or testing your app before deploying to customers.</p>
+            <h3 class="text-2xl">Key Features</h3>
+            <div class="flex gap-5 flex-col  text-2xl">
+              <div class="flex gap-4 items-center ">
+                <i class="fa-solid fa-check"></i>
+                <p class="">Free for personal use</p>
+              </div>
+              <div class="flex gap-4 items-center">
+                <i class="fa-solid fa-check"></i>
+                <p>Free for personal use</p>
+              </div>
+              <div class="flex gap-4 items-center">
+                <i class="fa-solid fa-xmark"></i>
+                <p>Free for personal use</p>
+              </div>
+              <div class="flex gap-4 items-center">
+                <i class="fa-solid fa-xmark"></i>
+                <p>Free for personal use</p>
+              </div>
+            </div>
+            <button class="border py-4 text-4xl rounded-2xl bg-blue-600 text-white">Read Docs</button>
+          </div>
+          <div class="border-none bg-blue-100 rounded-2xl px-6 py-3 flex flex-col gap-8">
+            <h1 class="text-5xl font-medium">Free</h1>
+            <p class="text-3xl">For personal use or testing your app before deploying to customers.</p>
+            <h3 class="text-2xl">Key Features</h3>
+            <div class="flex gap-5 flex-col  text-2xl">
+              <div class="flex gap-4 items-center ">
+                <i class="fa-solid fa-check"></i>
+                <p class="">Free for personal use</p>
+              </div>
+              <div class="flex gap-4 items-center">
+                <i class="fa-solid fa-check"></i>
+                <p>Free for personal use</p>
+              </div>
+              <div class="flex gap-4 items-center">
+                <i class="fa-solid fa-xmark"></i>
+                <p>Free for personal use</p>
+              </div>
+              <div class="flex gap-4 items-center">
+                <i class="fa-solid fa-xmark"></i>
+                <p>Free for personal use</p>
+              </div>
+            </div>
+            <button class="border py-4 text-4xl rounded-2xl bg-blue-600 text-white">Read Docs</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ? FAQS SECTION -->
+    <section class="min-h-screen mt-40">
+      <div class=" ml-10">
+        <h1 class="text-7xl font-medium">FAQs</h1>
+        <div class="flex gap-10 flex-wrap">
+          <div id="faqsColumn" class=" flex bg-blue-50 gap-20 flex-col mt-10 border border-gray-300 px-6 py-9 rounded-2xl h-30 overflow-hidden ">
+              <div class="flex items-center justify-center gap-50 ">
+                <h1  class="text-gray-500 font-medium text-4xl">Is ToDesktop For Me?</h1>
+                <div class="">
+                 <i id="faqsBtn" class="faqsBtn fa-solid fa-angle-down text-4xl text-gray-500"></i>
+                 <i id="UpfaqsBtn" class="fa-solid fa-angle-up text-4xl text-gray-500 hidden"></i> 
+                </div>
+              </div>
+              <p class="font-medium text-2xl">That depends! If you would like to distribute your web app to <br> your users as a downloadable desktop app then ToDesktop <br> is for you.</p>
+          </div>
+          <div id="faqsColumn" class=" flex bg-blue-50 gap-20 flex-col mt-10 border border-gray-300 px-6 py-9 rounded-2xl h-30 overflow-hidden ">
+              <div class="flex items-center justify-center gap-50 ">
+                <h1  class="text-gray-500 font-medium text-center text-4xl">Is ToDesktop For Me?</h1>
+                <div class="flex justify-center items-center">
+                 <i id="faqsBtn" class="faqsBtn fa-solid fa-angle-down text-4xl text-gray-500"></i>
+                 <i id="UpfaqsBtn" class="fa-solid fa-angle-up text-4xl text-gray-500 hidden"></i> 
+                </div>
+              </div>
+              <p class="font-medium text-2xl">That depends! If you would like to distribute your web app to <br> your users as a downloadable desktop app then ToDesktop <br> is for you.</p>
+          </div>
+          <div id="faqsColumn" class=" flex bg-blue-50 gap-20 flex-col mt-10 border border-gray-300 px-6 py-9 rounded-2xl h-30 overflow-hidden ">
+              <div class="flex items-center justify-center gap-50 ">
+                <h1  class="text-gray-500 font-medium text-4xl">Is ToDesktop For Me?</h1>
+                <div class="">
+                 <i id="faqsBtn" class="faqsBtn fa-solid fa-angle-down text-4xl text-gray-500"></i>
+                 <i id="UpfaqsBtn" class="fa-solid fa-angle-up text-4xl text-gray-500 hidden"></i> 
+                </div>
+              </div>
+              <p class="font-medium text-2xl">That depends! If you would like to distribute your web app to <br> your users as a downloadable desktop app then ToDesktop <br> is for you.</p>
+          </div>
+          <div id="faqsColumn" class=" flex bg-blue-50 gap-20 flex-col mt-10 border border-gray-300 px-6 py-9 rounded-2xl h-30 overflow-hidden ">
+              <div class="flex items-center justify-center gap-50 ">
+                <h1  class="text-gray-500 font-medium text-4xl">Is ToDesktop For Me?</h1>
+                <div class="">
+                 <i id="faqsBtn" class="faqsBtn fa-solid fa-angle-down text-4xl text-gray-500"></i>
+                 <i id="UpfaqsBtn" class="fa-solid fa-angle-up text-4xl text-gray-500 hidden"></i> 
+                </div>
+              </div>
+              <p class="font-medium text-2xl">That depends! If you would like to distribute your web app to <br> your users as a downloadable desktop app then ToDesktop <br> is for you.</p>
+          </div>
+          <div id="faqsColumn" class=" flex bg-blue-50 gap-20 flex-col mt-10 border border-gray-300 px-6 py-9 rounded-2xl h-30 overflow-hidden ">
+              <div class="flex items-center justify-center gap-50 ">
+                <h1  class="text-gray-500 font-medium text-4xl">Is ToDesktop For Me?</h1>
+                <div class="">
+                 <i id="faqsBtn" class="faqsBtn fa-solid fa-angle-down text-4xl text-gray-500"></i>
+                 <i id="UpfaqsBtn" class="fa-solid fa-angle-up text-4xl text-gray-500 hidden"></i> 
+                </div>
+              </div>
+              <p class="font-medium text-2xl">That depends! If you would like to distribute your web app to <br> your users as a downloadable desktop app then ToDesktop <br> is for you.</p>
+          </div>
+          <div id="faqsColumn" class=" flex bg-blue-50 gap-20 flex-col mt-10 border border-gray-300 px-6 py-9 rounded-2xl h-30 overflow-hidden ">
+              <div class="flex items-center justify-center gap-50 ">
+                <h1  class="text-gray-500 font-medium text-4xl">Is ToDesktop For Me?</h1>
+                <div class="">
+                 <i id="faqsBtn" class="faqsBtn fa-solid fa-angle-down text-4xl text-gray-500"></i>
+                 <i id="UpfaqsBtn" class="fa-solid fa-angle-up text-4xl text-gray-500 hidden"></i> 
+                </div>
+              </div>
+              <p class="font-medium text-2xl">That depends! If you would like to distribute your web app to <br> your users as a downloadable desktop app then ToDesktop <br> is for you.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ? FOTTER SECTION -->
+      <div class="my-30">
+        <div class="mx-15 rounded-2xl bg-gray-100 gap-20 px-10 py-20 flex flex-col lg:flex-row  lg:justify-between">
+          <div class="flex items-center gap-5">
+            <img src="https://anuj-kumar-sharma.github.io/tailwind-landing-page/assets/asset%200.png" alt="">
+            <p class="text-3xl font-medium">ToDesktop</p>
+          </div>
+          <div class="flex gap-5 text-2xl">
+            <p><i class="fa-brands fa-twitter"></i></p>
+            <p><i class="fa-brands fa-github"></i></p>
+            <p>Documentation</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ? About Section -->
+       <div class="flex flex-col mb-20 justify-center items-center  gap-5">
+        <p class="text-2xl text-gray-600 font-bold">Code Written By Himasnhu Singh Bisht</p>
+        <p class="text-lg text-gray-400">© 2026 ToDesktop, Inc. All rights reserved.</p>
+       </div>
+    </section>
+
+  </section>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+    integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"
+    integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
